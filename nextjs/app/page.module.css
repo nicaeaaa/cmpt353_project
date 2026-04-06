@@ -1,0 +1,11 @@
+.wrap  { max-width:900px; margin:0 auto; padding:48px 16px; }
+.hero  { text-align:center; padding:64px 0 48px; }
+.hero h1 { font-size:3rem; font-weight:800; color:#172b4d; margin-bottom:16px; }
+.hero p  { font-size:1.25rem; color:#6b778c; margin-bottom:32px; }
+.actions { display:flex; gap:12px; justify-content:center; }
+.actions button { font-size:1rem; padding:12px 28px; }
+.grid  { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px; }
+.tile  { background:#fff; border-radius:8px; padding:24px; text-align:center; box-shadow:0 1px 3px rgba(9,30,66,.13); }
+.tile span { font-size:2rem; }
+.tile h3   { margin:12px 0 8px; font-size:1rem; font-weight:700; }
+.tile p    { font-size:0.875rem; color:#6b778c; }

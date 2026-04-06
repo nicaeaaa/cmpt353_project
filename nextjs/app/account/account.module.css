@@ -1,0 +1,4 @@
+.card    { max-width:400px; margin:48px auto; text-align:center; padding:40px; }
+.avatar  { width:72px; height:72px; border-radius:50%; background:#0052cc; color:#fff; font-size:2rem; font-weight:700; display:flex; align-items:center; justify-content:center; margin:0 auto 16px; }
+.card h2 { font-size:1.5rem; font-weight:700; margin-bottom:4px; }
+.username{ color:#6b778c; font-size:0.875rem; margin-bottom:12px; }

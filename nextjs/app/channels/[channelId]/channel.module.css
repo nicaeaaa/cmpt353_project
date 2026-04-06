@@ -1,0 +1,14 @@
+.header { display:flex; align-items:flex-start; justify-content:space-between; margin-bottom:24px; gap:16px; flex-wrap:wrap; }
+.header h1 { font-size:1.75rem; font-weight:700; }
+.desc { font-size:0.875rem; color:#6b778c; margin-top:4px; }
+.list { display:flex; flex-direction:column; gap:12px; }
+.postCard { padding:16px 20px; margin-bottom:0; }
+.postTop  { display:flex; gap:16px; align-items:flex-start; }
+.postContent { flex:1; min-width:0; }
+.postTitle { background:none; border:none; padding:0; font-size:1rem; font-weight:700; color:#0052cc; cursor:pointer; text-align:left; width:100%; line-height:1.4; }
+.postTitle:hover { text-decoration:underline; }
+.postTitle:focus { outline:2px solid #4c9aff; border-radius:2px; }
+.postMeta { font-size:0.8rem; color:#6b778c; margin-top:4px; }
+.expanded { margin-top:16px; border-top:1px solid #dfe1e6; padding-top:16px; }
+.postBody { font-size:0.9rem; line-height:1.6; white-space:pre-wrap; }
+.postImage { max-width:100%; max-height:400px; border-radius:6px; margin-top:12px; border:1px solid #dfe1e6; }

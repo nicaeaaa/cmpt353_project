@@ -1,0 +1,6 @@
+.navbar { display:flex; align-items:center; justify-content:space-between; background:#0052cc; padding:0 24px; height:56px; position:sticky; top:0; z-index:100; box-shadow:0 2px 4px rgba(0,0,0,.2); }
+.brand a { color:#fff; font-size:1.25rem; font-weight:700; text-decoration:none; }
+.links   { display:flex; align-items:center; gap:8px; }
+.links a { color:rgba(255,255,255,.85); text-decoration:none; padding:6px 12px; border-radius:4px; font-size:0.875rem; font-weight:500; transition:background 0.15s; }
+.links a:hover, .links a:focus { background:rgba(255,255,255,.15); color:#fff; outline:none; }
+.signout { padding:6px 12px; font-size:0.875rem; }

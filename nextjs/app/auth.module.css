@@ -1,0 +1,6 @@
+.page  { display:flex; justify-content:center; padding:48px 16px; }
+.card  { width:100%; max-width:420px; height:fit-content; }
+.card h2 { font-size:1.5rem; margin-bottom:24px; }
+.submit  { width:100%; padding:10px; font-size:1rem; margin-top:8px; }
+.switch  { text-align:center; margin-top:16px; font-size:0.875rem; color:#6b778c; }
+.switch a { color:#0052cc; font-weight:600; }

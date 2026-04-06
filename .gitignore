@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.env.local
+node/public/images/*
+!node/public/images/.gitkeep
+nextjs/public/images/*
+!nextjs/public/images/.gitkeep
+*.log
+.DS_Store

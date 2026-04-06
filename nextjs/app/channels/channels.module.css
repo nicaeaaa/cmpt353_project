@@ -1,0 +1,9 @@
+.header { display:flex; align-items:center; justify-content:space-between; margin-bottom:24px; flex-wrap:wrap; gap:12px; }
+.header h1 { font-size:1.75rem; font-weight:700; }
+.list { display:flex; flex-direction:column; gap:12px; }
+.card { display:flex; align-items:center; justify-content:space-between; background:#fff; border-radius:8px; box-shadow:0 1px 3px rgba(9,30,66,.13); padding:20px; text-decoration:none; color:inherit; transition:box-shadow 0.15s,transform 0.1s; }
+.card:hover { box-shadow:0 4px 12px rgba(9,30,66,.18); transform:translateY(-1px); }
+.card:focus { outline:2px solid #4c9aff; }
+.card h3 { font-size:1rem; font-weight:700; color:#0052cc; }
+.card p  { font-size:0.875rem; color:#6b778c; margin-top:4px; }
+.meta { font-size:0.75rem; color:#97a0af; white-space:nowrap; margin-left:16px; }

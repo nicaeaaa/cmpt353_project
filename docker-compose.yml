@@ -1,0 +1,43 @@
+version: '3.9'
+services:
+
+  # Next.js Frontend (replaces React/CRA)
+  nextjs:
+    build: ./nextjs
+    container_name: fe1
+    ports:
+      - "80:3000"
+    environment:
+      - API_INTERNAL_URL=http://node1:8080
+    depends_on:
+      - node1
+
+  # Node/Express API
+  node1:
+    build: ./node
+    container_name: n1
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./node/public/images:/usr/src/app/public/images
+    depends_on:
+      mysql1:
+        condition: service_healthy
+
+  # MySQL Database
+  mysql1:
+    image: mysql:8.0
+    container_name: db1
+    environment:
+      MYSQL_ROOT_PASSWORD: admin
+      MYSQL_DATABASE: projectDB
+    volumes:
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql
+      - dbdata:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-padmin"]
+      timeout: 20s
+      retries: 10
+
+volumes:
+  dbdata:
